@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to bottom, white, lightblue);
+}
+
+button {
+    background-color: rgb(178, 241, 220);
+    border: 7px;
+    border-radius: 5px;
+    padding: 9px;
+    cursor: pointer;
+    font-size: 15px;
+    background: linear-gradient(to bottom, rgb(178, 241, 220), white);
+    text-shadow: 0px 3px 3px rgba(0,0,0,0.4);
+    margin-top: 10px;
+}
+
+button:hover {
+    background: linear-gradient(to top, rgb(178, 241, 220), white);
+}
+
+input[type="password"] {
+    border: none;
+    border-radius: 8px;
+    height: 22px;
+    width: 233px;
+    border: none;
+}
+
+label {
+    font-family: 'Stack Sans Text', sans-serif;
+    font-size: 19px;
+    margin-bottom: 1px;
+    display: block;
+    text-shadow: 0px 3px 4px rgba(0,0,0,0.4);
+}
